@@ -1,0 +1,5 @@
+#https://docs.kanaries.net/topics/Python/pycache
+serviceAccountKey.json
+.streamlit/secrets.toml
+__pycache__/
+.idea/
